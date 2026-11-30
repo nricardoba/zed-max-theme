@@ -1,6 +1,6 @@
 # Max Theme
 
-A dark theme for [Zed](https://zed.dev) with syntax highlighting based on One Dark.
+A dark theme for [Zed](https://github.com/zed-industries/zed) featuring a neutral charcoal interface, sage-green accents, and syntax highlighting inspired by One Dark.
 
 ## Screenshot
 
