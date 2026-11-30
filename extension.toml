@@ -3,5 +3,5 @@ name = "Max Theme"
 version = "0.1.1"
 schema_version = 1
 authors = ["Ricardo Araújo <nricardoba@gmail.com>"]
-description = "A dark theme featuring a neutral carbon-black UI and One Dark-inspired syntax."
+description = "A dark theme featuring a neutral carbon-black UI and syntax inspired by One Dark."
 repository = "https://github.com/nricardoba/zed-max-theme"
