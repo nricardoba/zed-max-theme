@@ -1,6 +1,6 @@
 # Max Theme
 
-A dark theme for [Zed](https://github.com/zed-industries/zed) featuring a neutral charcoal interface, sage-green accents, and syntax highlighting inspired by One Dark.
+A dark theme for [Zed](https://github.com/zed-industries/zed) featuring a neutral onyx and carbon-black interface, muted teal accents, and syntax highlighting inspired by One Dark.
 
 ## Screenshot
 
@@ -10,20 +10,22 @@ A dark theme for [Zed](https://github.com/zed-industries/zed) featuring a neutra
 
 ## Palette
 
-| Role                        | Color            | Hex       |
-| --------------------------- | ---------------- | --------- |
-| Primary (Editor & Terminal) | Dark charcoal    | `#161616` |
-| Secondary (Panels & Bars)   | Charcoal         | `#1a1a1a` |
-| Border                      | Subtle gray      | `#262626` |
-| Accent                      | Muted sage green | `#6c9c77` |
+| Role                        | Color                | Hex       |
+| --------------------------- | -------------------- | --------- |
+| Primary (Editor & Terminal) | Onyx                 | `#161616` |
+| Secondary (Panels & Bars)   | Carbon Black         | `#1a1a1a` |
+| Border                      | Lighter Carbon Black | `#262626` |
+| Accent                      | Muted Teal           | `#6c9c77` |
+
+Color names from [Coolors](https://coolors.co/).
 
 ## Installation
 
 ### From Zed Extensions
 
-1. Open Zed and open the Extensions view (`cmd-shift-x` on macOS or `ctrl-shift-x` on Linux).
+1. Open Zed and open the Extensions view (`cmd-shift-x` on macOS or `ctrl-shift-x` on Linux/Windows).
 2. Search for **Max Theme** and click **Install**.
-3. Open the theme selector (`cmd-k cmd-t` / `ctrl-k ctrl-t`) and choose **Max Dark**.
+3. Open the theme selector (`cmd-k cmd-t` on macOS or `ctrl-k ctrl-t` on Linux/Windows) and choose **Max Dark**.
 
 ### Local / Dev Extension
 
