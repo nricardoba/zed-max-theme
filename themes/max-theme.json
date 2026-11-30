@@ -154,16 +154,6 @@
         "warning": "#ffbf00ff",
         "warning.background": "#dec1841a",
         "warning.border": "#5d4c2fff",
-        "accents": [
-          "#6c9c77ff",
-          "#73ade9ff",
-          "#bf956aff",
-          "#b477cfff",
-          "#6eb4bfff",
-          "#d07277ff",
-          "#dec184ff",
-          "#a1c181ff"
-        ],
         "players": [
           {
             "cursor": "#6c9c77ff",
