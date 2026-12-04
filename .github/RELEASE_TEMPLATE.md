@@ -3,12 +3,15 @@
 Short summary of this release (e.g., palette refinements, contrast improvements, or syntax highlighting updates).
 
 ### Added
+
 - Add ...
 
 ### Changed
+
 - Update ... (e.g., editor UI, terminal, or syntax token colors)
 
 ### Fixed
+
 - Fix ...
 
 ---
